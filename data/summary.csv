@@ -1,0 +1,4 @@
+serial,temperature,power,osnr,ber,status
+DUT001,24.3,-7.0,29.87,1e-05,FAIL
+DUT002,30.58,-5.0,34.49,1e-08,PASS
+DUT003,35.89,-8.0,30.47,1e-08,PASS
